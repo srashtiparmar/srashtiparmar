@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Srashti 👋
 
-<!--
-**srashtiparmar/srashtiparmar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+Engineering student learning Java, Web Development, and GitHub.
 
-Here are some ideas to get you started:
+## 💻 Tech Stack
+- Java
+- HTML
+- CSS
+- Git & GitHub
+- MongoDB
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Current Projects
+- Smart Syllabus Planner
+
+## 🌱 Currently Learning
+- Backend Development
+- DBMS
+- MongoDB
