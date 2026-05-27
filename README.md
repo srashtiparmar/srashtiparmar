@@ -17,3 +17,16 @@ Engineering student learning Java, Web Development, and GitHub.
 - Backend Development
 - DBMS
 - MongoDB
+## 💻 Tech Stack
+
+![Java](https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=openjdk)
+
+![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python)
+
+![MongoDB](https://img.shields.io/badge/MongoDB-green?style=for-the-badge&logo=mongodb)
+
+![Git](https://img.shields.io/badge/Git-black?style=for-the-badge&logo=git)
+
+![HTML5](https://img.shields.io/badge/HTML5-red?style=for-the-badge&logo=html5)
+
+![CSS3](https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3)
